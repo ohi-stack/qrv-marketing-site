@@ -43,14 +43,39 @@
     "Preserve this repository as migration/source history until retirement evidence is complete.",
     "Mobile and desktop must render from the same canonical qrv-node source revision.",
     "Protected API credentials and registry secrets must never be committed with site files.",
-    "Public verification behavior remains deterministic under QRVP-1 and QVS-1.0."
+    "Public verification behavior remains deterministic under QRVP-1 and QVS-1.0.",
+    "Keep the current-source snapshot byte-for-byte immutable; preserve historical content separately.",
+    "Never interpret a source manifest, historical claim, proposed PR or saved Sites version as evidence of live cryptography, authorized issuance, database access or connector operation.",
+    "The protected source snapshot is archival only; do not activate its D1 database, admin APIs or issuer runtime as a competing authority."
   ],
-  "lastUpdated": "2026-11-14",
-  "currentSourceCommit": "c33a19764ce9ae663a5660f7c274aad80ae0ece0",
+  "lastUpdated": "2026-12-30",
+  "currentSourceCommit": "173d8403784a24b5ed23e4ad4c6d4cac325cd3b4",
   "currentSourceRoot": "sites/current-source",
-  "latestSavedSiteVersion": 14,
-  "sourceAheadOfSavedVersion": true,
-  "nodeIntegrationStatus": "public-frontend-integrated-protected-sites-runtime-preserved-for-review",
-  "savedSiteSourceCommit": "06da543017695394c460da060d28e18d8e6ad857",
-  "syncStatus": "prepared-for-review"
+  "latestSavedSiteVersion": 15,
+  "sourceAheadOfSavedVersion": false,
+  "nodeIntegrationStatus": "reference-only; protected Sites runtime not activated; current live parity unverified",
+  "savedSiteSourceCommit": "173d8403784a24b5ed23e4ad4c6d4cac325cd3b4",
+  "syncStatus": "reference-snapshot-and-historical-content-preserved",
+  "historicalContent": {
+    "sourceRef": "b37b27a1650eba16a40d941002221fe495a4d2c5",
+    "sourceFile": "sites/qrv-global-verification/content/unified-trust-2026-10-10.md",
+    "sourceDate": "2026-10-10",
+    "status": "historical-design-reference-only; no independent production approval or live evidence inferred",
+    "savedSiteVersionAtReference": 12,
+    "savedSiteSourceCommitAtReference": "b551e69d9a797d18376315a8353e7521c07b175f",
+    "trustPillars": [
+      "Unified cryptographic security",
+      "Selective privacy",
+      "Open standards",
+      "Seamless integration"
+    ]
+  },
+  "earlierSourceSync": {
+    "recordedDate": "2026-11-14",
+    "currentSourceCommit": "c33a19764ce9ae663a5660f7c274aad80ae0ece0",
+    "latestSavedSiteVersion": 14,
+    "sourceAheadOfSavedVersion": true,
+    "savedSiteSourceCommit": "06da543017695394c460da060d28e18d8e6ad857",
+    "status": "historical metadata superseded by the current source inventory"
+  }
 }

@@ -3,10 +3,10 @@
   "version": "1.4.1",
   "private": true,
   "type": "module",
-  "description": "Canonical public website source for the QR-V Global Verification Network, including synchronized ChatGPT Sites source from qrv-global-verification.",
+  "description": "Reference-only historical QR-V marketing and ChatGPT Sites source archive; qrv-node remains the sole public runtime.",
   "scripts": {
     "dev": "node server.js",
-    "check": "node scripts/check.mjs && node scripts/verify-sites-source.mjs && npm run check:current-site",
+    "check": "node scripts/check.mjs && node scripts/verify-sites-source.mjs && npm run check:current-site && node scripts/check-reference-boundary.mjs",
     "sites:check": "node scripts/verify-sites-source.mjs",
     "build": "node scripts/build.mjs",
     "start": "node scripts/source-only-start.mjs",
